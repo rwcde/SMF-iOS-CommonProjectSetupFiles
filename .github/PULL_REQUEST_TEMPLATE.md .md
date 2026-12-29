@@ -4,7 +4,7 @@
 Use it as reminder and to communicate that you actually did these things.--->
 
 - [ ] I have verified that the change actually does what it promises
-- [ ] I have updated or created the example usage in the [SMF-iOS-ProjectSetupExample](https://github.com/smartmobilefactory/SMF-iOS-ProjectSetupExample) project
+- [ ] I have updated or created the example usage in the [SMF-iOS-ProjectSetupExample](https://github.com/rwcde/SMF-iOS-ProjectSetupExample) project
 - [ ] I have added necessary documentation (if appropriate)
 - [ ] I have reviewed the Git diff to make sure only changes I wanted to push are in the pull request
 
